@@ -10,6 +10,9 @@ typedef struct{
 
 ImgMetaData loadImage(const char* imgPath);
 
+// Returns -1 if invalid
+int getIndex(ImgMetaData* data, int x, int y, int c);
+
 void freeImage(ImgMetaData *data);
 
 #endif
